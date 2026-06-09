@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-orkut-bg: #D4E2F7;
+  --color-orkut-darkBg: #0F172A;
+  --color-orkut-blue: #5089DB;
+  --color-orkut-pink: #ED2590;
+  --color-orkut-card: #FFFFFF;
+  --color-orkut-text: #444444;
+  
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-orkut-bg);
+  color: var(--color-orkut-text);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+}
